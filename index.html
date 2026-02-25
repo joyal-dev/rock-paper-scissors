@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Premium Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <main class="game-container">
+        <header>
+            <h1>Toss</h1>
+        </header>
+
+        <section class="target-setting">
+            <label for="target-score-input" class="score-label">Target Score:</label>
+            <input type="number" id="target-score-input" value="5" min="1">
+        </section>
+
+        <section class="scoreboard">
+            <div class="score-box">
+                <span class="score-label">Player</span>
+                <span id="player-score" class="score-value">0</span>
+            </div>
+            <div class="score-box">
+                <span class="score-label">CPU</span>
+                <span id="computer-score" class="score-value">0</span>
+            </div>
+        </section>
+
+        <section class="game-area">
+            <div id="player-choice-display" class="choice-display waiting">❔</div>
+            <div class="vs">VS</div>
+            <div id="computer-choice-display" class="choice-display waiting">❔</div>
+        </section>
+
+        <div class="result-overlay">
+            <p id="result-text" class="result-text"></p>
+        </div>
+
+        <section class="controls">
+            <button class="btn-choice" data-choice="rock" title="Rock">✊</button>
+            <button class="btn-choice" data-choice="paper" title="Paper">✋</button>
+            <button class="btn-choice" data-choice="scissors" title="Scissors">✌️</button>
+        </section>
+
+        <div id="winner-modal" class="modal">
+            <div class="modal-content">
+                <h2 id="winner-text">Player Wins!</h2>
+                <div class="modal-emoji" id="winner-emoji">🏆</div>
+                <button id="reset-btn" class="btn-reset">Play Again</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
